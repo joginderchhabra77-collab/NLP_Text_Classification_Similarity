@@ -1,0 +1,126 @@
+ticket_id,complaint_text,category,resolution_text
+T001,My order has not arrived after seven days,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T002,Package delivery is delayed again,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T003,Courier failed to deliver my order,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T004,My shipment is stuck at the warehouse,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T005,The delivery tracking status is incorrect,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T006,Order was delivered to the wrong address,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T007,I need help with a missing parcel,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T008,My delivery date keeps changing,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T009,The courier returned my package without asking,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T010,The shipment has not reached my location,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T011,Where is the parcel that was meant to arrive yesterday,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T012,The tracking page says delivered but nothing arrived,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T013,Please update the delivery window for my package,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T014,My grocery order reached two days late,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T015,The courier did not attempt delivery,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T016,I received no shipment notification for this order,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T017,The dispatch status has not changed for a week,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T018,My package was sent to another city,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T019,The delivery driver missed the scheduled slot,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T020,Can you locate my missing shipment,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T021,The parcel is delayed at the regional hub,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T022,Please reschedule the courier delivery for tomorrow,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T023,The shipping estimate was wrong,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T024,My package is marked out for delivery for three days,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T025,The parcel never reached my doorstep,Delivery Issue,Review shipment scan events and courier ETA; verify delivery address before updating the customer.
+T026,Payment failed but money was deducted,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T027,My credit card was charged twice,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T028,The payment gateway rejected my transaction,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T029,Money was debited but the order failed,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T030,I cannot complete payment using my card,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T031,The UPI transaction keeps failing,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T032,An unauthorized charge appeared on my card,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T033,My payment is still pending confirmation,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T034,The checkout payment page is not working,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T035,The bank deducted money twice for one purchase,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T036,Card payment timed out at the checkout screen,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T037,The transaction was declined although funds are available,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T038,I was charged an extra processing fee,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T039,UPI payment completed but checkout shows unpaid,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T040,My net banking transaction is failing,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T041,Please verify the duplicate debit from my account,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T042,The purchase amount was charged incorrectly,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T043,The payment link shows an error,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T044,My debit card authorization was rejected,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T045,The billing page does not accept my payment method,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T046,The bank shows a successful charge but the order failed,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T047,I cannot complete the transaction with my wallet,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T048,An incorrect amount was debited during checkout,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T049,The payment confirmation never appeared,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T050,My prepaid order is showing as unpaid,Payment Issue,Inspect payment transaction and bank gateway references; escalate disputed debits through approved payment processes.
+T051,The washing machine stopped working,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T052,My new refrigerator is making loud noises,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T053,The product arrived with a broken screen,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T054,The appliance is defective and overheating,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T055,The television display has dead pixels,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T056,The product quality is extremely poor,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T057,The mobile phone battery drains quickly,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T058,The purchased item stopped functioning,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T059,The mixer grinder motor is damaged,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T060,The headphones produce distorted sound,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T061,The air conditioner is leaking water,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T062,The blender stopped spinning after two uses,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T063,The laptop screen flickers constantly,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T064,The fabric tore on the first wear,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T065,The item is cracked and unusable,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T066,The vacuum cleaner has a faulty motor,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T067,The earphones arrived with damaged wiring,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T068,The refrigerator is not cooling properly,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T069,The power button is broken on the device,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T070,The speaker makes a buzzing noise,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T071,This product does not function as advertised,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T072,The charger overheats during normal use,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T073,The plastic casing is broken near the hinge,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T074,The quality of the replacement part is poor,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T075,The appliance stopped working within a week,Product Quality,Review warranty status and evidence; arrange approved technical inspection or replacement assessment.
+T076,I returned the item but refund is pending,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T077,My refund has not reached my bank account,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T078,The refund processing is taking too long,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T079,I need my money back for a cancelled order,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T080,Refund was approved but not credited,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T081,Please provide the status of my refund,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T082,My refund request is still unresolved,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T083,The returned product refund is delayed,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T084,I have not received the promised refund,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T085,The refund amount is less than expected,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T086,Where is the refund for my cancelled booking,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T087,I sent back the product but my money has not returned,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T088,The refund reference number is missing,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T089,Please process my reimbursement for the return,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T090,I am waiting for the credit after cancellation,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T091,The refund has not appeared in my statement,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T092,The return was accepted but repayment is pending,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T093,I was promised a refund last week,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T094,The refund amount credited was incomplete,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T095,How long until I receive my money back,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T096,I requested a refund but the status is unchanged,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T097,The cancellation credit has not been processed,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T098,My return is complete but no refund was issued,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T099,I need a refund confirmation for the returned item,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T100,Please release the remaining refund balance,Refund Issue,"Verify return acceptance, refund status and settlement reference; escalate overdue reversals."
+T101,I cannot log in to my account,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T102,My password reset link is not working,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T103,The customer account has been locked,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T104,I am unable to update my profile details,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T105,My login verification code never arrives,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T106,I cannot change my registered mobile number,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T107,The app keeps logging me out,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T108,My account is showing incorrect personal details,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T109,The authentication process keeps failing,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T110,I cannot access my account after password reset,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T111,My profile has been deactivated unexpectedly,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T112,I forgot the login credentials and cannot reset them,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T113,Two factor authentication is not sending a code,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T114,The password recovery email never arrived,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T115,I cannot update my account email address,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T116,The sign in page is stuck loading,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T117,My login credentials are not being accepted,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T118,Please unlock my customer profile,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T119,I am unable to verify my identity for login,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T120,The application signed me out repeatedly,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T121,My account settings do not save changes,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T122,I cannot open my profile from the mobile app,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T123,The authentication code is marked invalid,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T124,I am locked out after too many login attempts,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
+T125,The account recovery option has stopped working,Account Issue,"Use approved identity verification; troubleshoot authentication, recovery and account security settings."
