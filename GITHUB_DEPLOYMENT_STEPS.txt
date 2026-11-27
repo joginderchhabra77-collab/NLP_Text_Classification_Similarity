@@ -1,0 +1,38 @@
+GITHUB + STREAMLIT PUBLISHING CHECKLIST
+
+1. Sign in: https://github.com
+2. Click + (top right) > New repository
+3. Repository: NLP_Text_Classification_Similarity
+4. Description: NLP customer complaint classification and document similarity using TF-IDF, N-grams, scikit-learn and Streamlit.
+5. Select Public. Do not initialize with a README, .gitignore, or license.
+6. Click Create repository.
+7. Download/extract the provided project ZIP onto your PC.
+8. In repository select Add file > Upload files.
+9. Upload the CONTENTS of the extracted folder (not the ZIP). Ensure these are at repository root:
+   - complaint_intelligence_dashboard.py
+   - nlp_engine.py
+   - requirements.txt
+   - README.md
+   - data/complaints.csv (the full 125-row dataset)
+   - data/batch_upload_example.csv
+   - tests/test_engine.py
+   Note: .streamlit/config.toml is optional styling and might need separate creation if GitHub browser ignores hidden files.
+10. Commit summary: Add NLP complaint intelligence application
+11. Click Commit changes on main branch.
+12. Verify the Python dashboard file is visible on repository home.
+
+DEPLOY A LIVE DEMO (optional)
+1. Open https://share.streamlit.io and sign in with GitHub.
+2. Create a new public app from your repository.
+3. Repository: YOUR_USERNAME/NLP_Text_Classification_Similarity
+4. Branch: main
+5. Main file path: complaint_intelligence_dashboard.py
+6. Click Deploy.
+7. Test the public *.streamlit.app link.
+
+LOCAL RUN ON WINDOWS
+Open Anaconda Prompt in extracted project folder:
+python -m pip install -r requirements.txt
+python -m streamlit run complaint_intelligence_dashboard.py
+
+Do not commit confidential customer data, passwords or API keys.
