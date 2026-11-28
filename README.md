@@ -1,98 +1,91 @@
-# ComplaintIQ — NLP Text Classification & Document Similarity
+ComplaintIQ — NLP Text Classification & Document Similarity
+ComplaintIQ is an interactive customer-service analytics application that classifies customer complaints into business categories and retrieves similar historical cases. It demonstrates how traditional natural language processing (NLP) can support faster case triage, consistent handling, and customer-experience analysis.
+Portfolio demonstration: All 125 customer complaints and resolution suggestions are synthetic. Model metrics are measured on a small synthetic holdout set; they are not evidence of real-world accuracy, cost savings, or business ROI.
 
-An interactive **Streamlit** portfolio application that classifies customer complaints into five business categories and finds similar historical tickets using **TF-IDF, word unigrams/bigrams, logistic regression and cosine similarity**. Requires no paid API key.
+Business problem
+Customer-service teams receive unstructured requests across email, chat, apps, and support portals. Manually categorizing messages and searching past cases can delay routing, duplicate investigations, and limit visibility into recurring problems. ComplaintIQ demonstrates an AI-assisted workflow for understanding incoming text and finding potentially useful precedent cases.
+Application features
+Feature	What it does
+Overview dashboard	Shows the sample ticket volume, issue distribution, and holdout evaluation metrics.
+Complaint classification	Predicts one of five complaint categories and flags cases for human review based on an adjustable demonstration threshold.
+Similar-case search	Finds related historical complaints using TF-IDF and cosine similarity, including synthetic resolution guidance.
+Batch analysis	Classifies multiple complaints from an uploaded CSV and exports the results.
+Model evaluation	Displays holdout accuracy, macro-F1, class-level metrics, and a confusion matrix.
 
-> **Demo, not a production system:** All 125 historical customer complaints and their suggested resolutions are synthetic. Holdout metrics reflect this small synthetic dataset, not real-world classification performance or achieved financial results.
 
-## Features
+Supported categories
+- Delivery Issue
+- Payment Issue
+- Product Quality
+- Refund Issue
+- Account Issue
+Sample input: My card was charged twice but the order failed.
+Expected issue type: Payment Issue (actual prediction depends on the model).
+NLP and machine-learning approach
+Incoming complaint text
+         |
+         v
+Text normalization (lowercase, URL and punctuation cleanup)
+         |
+         v
+TF-IDF features (unigrams and bigrams)
+         |
+         +----------------------------+
+         |                            |
+         v                            v
+Logistic Regression             Cosine similarity
+(complaint category)          (historical case retrieval)
+         |                            |
+         +-------------+--------------+
+                       v
+          Agent assistance / human review
+- Feature extraction: TfidfVectorizer with word unigrams and bigrams (ngram_range=(1, 2)), sublinear term frequency, and L2 normalization.
+- Text classification: Class-weighted logistic regression within a scikit-learn pipeline.
+- Document similarity: Cosine similarity between TF-IDF vectors of incoming and historical complaints.
+- Evaluation: A stratified 75%/25% training/test split. The demonstration classifier is subsequently refitted on all synthetic records for interactive predictions.
+- Review workflow: Adjustable threshold on uncalibrated model scores to illustrate when manual review may be appropriate.
+Bag-of-Words is a foundational count-based NLP technique relevant to the project, but the implemented application uses TF-IDF, not a separate Bag-of-Words classifier.
+Dataset
+The repository includes 125 synthetic labeled complaints across the five categories.
+Field	Purpose
+ticket_id	Synthetic ticket identifier
+complaint_text	Incoming customer message
+category	Training label
+resolution_text	Example resolution guidance
 
-- **Dashboard:** issue-category breakdown, dataset view and honest test metrics.
-- **Text classification:** single-complaint routing suggestions, category scores and manual-review flag.
-- **Similarity search:** top historical tickets with lexical similarity scores and synthetic resolution guidance.
-- **Batch classification:** upload a `complaint_text` CSV and download predictions.
-- **Model evaluation:** stratified holdout accuracy, macro-F1, per-category metrics and confusion matrix.
 
-## Project contents
+Input for the batch-processing feature requires a CSV column named complaint_text. A sample batch file is included in data/batch_upload_example.csv.
+Technology stack
+Python · Streamlit · scikit-learn · Pandas · NumPy · Plotly
 
-```text
-Complaint_Intelligence_NLP_App/
-├── complaint_intelligence_dashboard.py  # Streamlit entrypoint
-├── nlp_engine.py                         # training, prediction, retrieval
-├── requirements.txt                      # deploy dependencies
+No paid LLM or external API key is required. The demo model is trained locally from the included synthetic CSV when the app initializes.
+Run locally
+In Anaconda Prompt or your terminal, navigate to the project folder (containing requirements.txt) and run:
+python -m pip install -r requirements.txt
+python -m streamlit run complaint_intelligence_dashboard.py
+Open the local URL displayed in the terminal (typically http://localhost:8501).
+
+To run automated checks:
+python -m unittest discover -s tests -v
+Project structure
+NLP_Text_Classification_Similarity/
+├── complaint_intelligence_dashboard.py
+├── nlp_engine.py
+├── requirements.txt
 ├── README.md
 ├── .gitignore
 ├── .streamlit/
 │   └── config.toml
 ├── data/
-│   ├── complaints.csv                    # 125 synthetic labeled complaints
-│   └── batch_upload_example.csv          # example input for batch mode
+│   ├── complaints.csv
+│   └── batch_upload_example.csv
 └── tests/
     └── test_engine.py
-```
+Business relevance and measurement
+Potential applications include support-ticket triage, customer-experience analytics, recurring-issue detection, historical-case retrieval, and workflow prioritization in retail, e-commerce, telecom, banking, and other service industries.
 
-## Run on your Windows machine
+A real deployment should measure routing accuracy, macro-F1, case-retrieval relevance, average handling time, first-contact resolution, customer satisfaction, and operational cost per ticket. Any productivity or ROI claim requires evidence from a controlled pilot or production measurement; the synthetic demo does not establish such outcomes.
+Limitations and responsible use
+This is a learning and portfolio application—not a production CRM system. It uses a small, clean, English-only synthetic dataset and can misclassify unfamiliar phrasing, mixed-intent complaints, and novel issues. TF-IDF cosine similarity measures lexical overlap, not guaranteed semantic equivalence. The review score is not calibrated as a reliable probability. There is no customer login, persistent ticket storage, or enterprise access-control layer.
 
-Open **Anaconda Prompt** or **VS Code Terminal**, navigate to the folder containing `requirements.txt`, then run:
-
-```powershell
-python -m pip install -r requirements.txt
-python -m streamlit run complaint_intelligence_dashboard.py
-```
-
-Streamlit will print a localhost address, usually `http://localhost:8501`. If 8501 is occupied, it may use another port. You can specify one explicitly using `--server.port 8503`.
-
-## Run the automated checks
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-## Publish to your GitHub repository (browser, no Git commands needed)
-
-1. Sign in to [github.com](https://github.com) and click **+ → New repository**.
-2. Create a **Public** repository named `NLP_Text_Classification_Similarity`. Do not initialize with a README.
-3. Extract this project ZIP and open the extracted folder.
-4. In GitHub open the new repository, choose **Add file → Upload files**.
-5. Drag the **contents of the extracted project folder** into the upload area. The Python scripts, `requirements.txt`, `README.md`, `data` folder and `.streamlit` config must be placed at the repository root. Ensure the repository's directory structure matches the tree above. A browser upload may not include hidden folders like `.streamlit` when selecting folders; upload it using GitHub Desktop or create `.streamlit/config.toml` manually if absent. The app works without the optional theme config.
-6. Enter commit message `Add NLP complaint intelligence application` and click **Commit changes**.
-7. Confirm `complaint_intelligence_dashboard.py` and `requirements.txt` are visible at the repository root. If they appear inside an extra parent folder, either move them to the root or use the full nested path in Streamlit's *Main file path* field.
-
-**Note:** GitHub does not automatically host a Python server. Publishing the source code to GitHub and deploying a live Streamlit application are two separate steps.
-
-## Deploy a public live demo on Streamlit Community Cloud
-
-1. Go to [share.streamlit.io](https://share.streamlit.io), log in and connect your GitHub account.
-2. Select **Create app** / **New app** and **Deploy a public app from GitHub** (label may vary).
-3. Set **Repository** to `YOUR_GITHUB_USERNAME/NLP_Text_Classification_Similarity`.
-4. Set **Branch** to `main`.
-5. Set **Main file path** to `complaint_intelligence_dashboard.py`.
-6. Optionally customize the `*.streamlit.app` address, then click **Deploy**.
-7. Wait until the app launches, then open the generated public app URL and test the tabs.
-
-The platform installs dependencies from `requirements.txt`; model training happens automatically from the included synthetic CSV when the app starts. If you change code later, commit changes to GitHub to trigger an updated deployment.
-
-## Example issue categories
-
-| Category | Sample text |
-| --- | --- |
-| Delivery Issue | "My order has not arrived." |
-| Payment Issue | "My card was charged twice." |
-| Product Quality | "The new appliance stopped working." |
-| Refund Issue | "I returned the item but refund is pending." |
-| Account Issue | "I cannot log in to my account." |
-
-## Model design
-
-- Preprocessing: lowercase, URL/punctuation cleanup; negations are **kept**.
-- Supervised classification: TF-IDF `ngram_range=(1, 2)` → weighted logistic regression.
-- Evaluation: a fixed, stratified 75/25 train/test holdout; test metrics computed on the **training-only fitted** pipeline, then a separate final demo classifier is refitted on all 125 cases.
-- Similarity: separate TF-IDF vectorizer fitted to the historical corpus + cosine similarity against the user query.
-- Review threshold: **uncalibrated** model scores; used only to demonstrate workflow, not as guaranteed correctness probabilities.
-
-## Next steps for production
-
-Use real consented data with personal details redacted, human-reviewed ground truth, more categories and multilingual cases. Evaluate precision/recall by class, grouped/time-based splits, retrieval relevance, calibrated confidence, security and auditability, and integration with CRM. Never automatically approve refunds, financial actions or account changes from this demo model.
-
-## Limitations
-
-This corpus intentionally uses clean, short, synthetic English examples. The model can misclassify paraphrases, new product types, mixed-intent complaints or novel vocabulary. Cosine similarity measures **lexical similarity**, not meaning; similar text can express opposite sentiments or outcomes. There is no database, authentication or persistent ticket storage.
+For production use, employ consented and redacted data, validated labels, larger representative tests, calibrated risk thresholds, human oversight, security controls, ongoing monitoring, and integration with approved enterprise systems.
